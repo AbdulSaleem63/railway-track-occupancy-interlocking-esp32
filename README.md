@@ -52,7 +52,7 @@ An embedded **Railway Signaling & Telecom (S&T)** prototype implemented on the *
 ## 4. Hardware & Serial Monitor Verification
 
 ### Case 1: All Blocks Clear — GREEN [PROCEED]
-![Case 1 Green](media/green.png)
+![Case 1 Green](media/Green.png)
 
 ### Case 2: Block 1 Occupied (Fail-Safe) — RED [STOP]
 ![Case 2 Red](media/red1.png)
